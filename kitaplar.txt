@@ -1,0 +1,3 @@
+Dune,Frank Herbert,101,450.00,1965
+Vakif,Isaac Asimov,101,50.00,1951
+Nutuk,M.K. Ataturk,102,50.00,1927
